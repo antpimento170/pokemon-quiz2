@@ -1,0 +1,20 @@
+{
+  "overview": "A fun Pokemon trivia quiz with 10 multiple-choice questions, score tracking, and a results screen. Features a Pokemon-themed design with light/dark mode support.",
+  "features": [
+    "10 Pokemon trivia questions",
+    "Multiple-choice answers with visual feedback",
+    "Score tracking and results screen",
+    "Light/dark mode toggle",
+    "Responsive mobile-first design",
+    "Progress indicator"
+  ],
+  "category": "entertainment",
+  "tags": [
+    "quiz",
+    "pokemon",
+    "trivia",
+    "game",
+    "interactive"
+  ],
+  "last_updated": "2026-05-04T15:12:43.876Z"
+}
